@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { Button } from "./Button";
-// import { DropDown } from "./DropDown";
 import { InputField } from "./InputField";
 import { SubSectionHeading } from "./SubSectionHeading";
 import PersonAddIcon from "@mui/icons-material/PersonAdd";
@@ -53,28 +52,29 @@ export const AddToQueue = (props) => {
           value={inputValue}
           onChange={(e) => setInputValue(e.target.value)}
         />
-        {/* <DropDown /> */}
+
         <select
           name="selectServiceType"
           id="selectServiceType"
           className="drop-down-menu"
           onChange={serviceTypeHandler}
-          defaultValue={serviceType}
+          value={serviceType}
         >
-          <DropDownOption value="selectServiceType" option="Select Service Type" />
+          <DropDownOption
+            value="selectServiceType"
+            option="Select Service Type"
+          />
           <DropDownOption value="consulting" option="Consulting" />
           <DropDownOption value="payment" option="Payment" />
           <DropDownOption value="support" option="Support" />
         </select>
 
-        <div className="add-queue-btn-container flex flex-row justify-center gap-2">
-          <Button
-            type="submit"
-            value="Add Customer"
-            className="add-queue-btn text-white"
-            icon={<PersonAddIcon />}
-          />
-        </div>
+        <Button
+          type="submit"
+          value="Add Customer"
+          className="add-queue-btn w-full text-white my-2 py-1 bg-blue-500 outline-none rounded-sm"
+          icon={<PersonAddIcon />}
+        />
       </form>
     </div>
   );

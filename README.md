@@ -1,4 +1,4 @@
-Queue Management System
+🚦Queue Management System
 
 A web-based Queue Management System built to efficiently manage customer queues in real-time.
 This application helps reduce waiting time, improve service efficiency, and enhance user experience.
@@ -24,7 +24,7 @@ Version Control: Git & GitHub
 🌐 Live Demo
 
 Deployed on Netlify
-👉 Add your deployed link here
+👉 https://qmanagementsystem.netlify.app/
 
 🎯 Use Case
 
@@ -46,4 +46,4 @@ Admin dashboard with analytics
 👨‍💻 Author
 
 Your Name
-GitHub: https://github.com/your-username
+GitHub: https://github.com/CodeWithYash99/Queue-Management-System

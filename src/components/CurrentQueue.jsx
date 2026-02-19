@@ -7,11 +7,8 @@ import PersonRemoveIcon from "@mui/icons-material/PersonRemove";
 export const CurrentQueue = (props) => {
   const { customerQueue, removeCustomer, customerService } = props;
 
-  console.log("Customer queue:", customerQueue);
-
   const customerServiceHandler = (id) => {
     customerService(id);
-    console.log(id);
   };
 
   const removeCustomerHandler = (id) => {

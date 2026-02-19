@@ -1,16 +1,49 @@
-# React + Vite
+Queue Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web-based Queue Management System built to efficiently manage customer queues in real-time.
+This application helps reduce waiting time, improve service efficiency, and enhance user experience.
 
-Currently, two official plugins are available:
+📌 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Add customers to queue
+View current queue list
+Remove / Serve next customer
+Real-time queue updates
+Responsive UI
+Optimized performance
+Clean and simple interface
 
-## React Compiler
+🛠 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Frontend: React (Vite)
+Styling: Tailwind CSS / Material UI (whichever you used)
+State Management: React Hooks
+Deployment: Netlify
+Version Control: Git & GitHub
 
-## Expanding the ESLint configuration
+🌐 Live Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Deployed on Netlify
+👉 Add your deployed link here
+
+🎯 Use Case
+
+This system can be used in:
+Banks
+Hospitals
+Government offices
+Customer service centers
+Retail stores
+
+🔮 Future Improvements
+
+Authentication & role-based access
+Backend integration (Node.js / Express)
+Token number generation
+SMS / Email notifications
+Admin dashboard with analytics
+
+👨‍💻 Author
+
+Your Name
+GitHub: https://github.com/your-username
